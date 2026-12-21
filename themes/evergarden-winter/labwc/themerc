@@ -1,0 +1,43 @@
+# general
+border.width: 1
+padding.height: 3
+
+# window border
+window.active.border.color: #4a585c
+window.inactive.border.color: #4a585c
+
+# window titlebar background
+window.active.title.bg.color: #1e2528
+window.inactive.title.bg.color: #1e2528
+
+# window titlebar text
+window.active.label.text.color: #f8f9e8
+window.inactive.label.text.color: #6f8788
+window.label.text.justify: center
+
+# window buttons
+window.active.button.unpressed.image.color: #96b4aa
+window.inactive.button.unpressed.image.color: #6f8788
+
+# menu
+menu.overlap.x: 0
+menu.overlap.y: 0
+menu.width.min: 50
+menu.width.max: 300
+menu.items.bg.color: #1e2528
+menu.items.text.color: #f8f9e8
+menu.items.active.bg.color: #374145
+menu.items.active.text.color: #f8f9e8
+menu.items.padding.x: 7
+menu.items.padding.y: 4
+menu.separator.width: 1
+menu.separator.padding.width: 6
+menu.separator.padding.height: 3
+menu.separator.color: #58686d
+
+# on screen display (window-cycle dialog)
+osd.bg.color: #1e2528
+osd.border.color: #4a585c
+osd.border.width: 1
+osd.label.text.color: #f8f9e8
+
