@@ -42,23 +42,16 @@
 
 ### Usage
 
-1. Install theme
-	```bash
-	mkdir -p ~/.local/share/themes
-	cp -r themes/evergarden-{variant} ~/.local/share/themes/
-	```
-
-2. Apply theme<br>
-	```xml
-	~/.config/labwc/rc.xml
-	----------------------
-	<labwc_config>
-		<theme>
-			<name>evergarden-{variant}</name>
-			<!-- further theme config -->
-		</theme>
-	</labwc_config>
-	```
+1. Copy the variant of your choice from `themes/` to `$XDG_DATA_HOME/themes/`
+2. Enable it in your Labwc config (usually `$XDG_CONFIG_HOME/labwc/rc.xml`)
+   ```xml
+   <labwc_config>
+     <theme>
+       <name>evergarden-{variant}</name>
+       <!-- further theme config -->
+     </theme>
+   </labwc_config>
+   ```
 
 ### Thanks to <3
 
@@ -71,4 +64,3 @@
 		<img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=LICENSE&message=Apache-2.0&colorA=2B3337&colorB=AFD9E6"/>
 	</a>
 </p>
-
